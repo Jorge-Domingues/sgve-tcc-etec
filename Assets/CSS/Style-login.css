@@ -1,0 +1,105 @@
+*{  
+
+    margin-top: 0%;
+    margin-left: 0%;
+}
+
+.fundo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-image: url("../Imagens/FUNDO.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    filter: blur(5px);
+    z-index: -1; /* geralmente -1 pra não sobrepor o conteúdo */
+}
+
+
+
+.content{
+    margin-top: 100px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    z-index: 2;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #C2F6FF;
+    text-align: center;
+}
+
+
+.caixa-login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 10px;
+    width: 300px;
+    height: 350px;
+    font-family: "Inter", sans-serif;
+    font-style: normal;
+    font-weight: 200;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+   
+    
+}
+
+.form-input{
+    position: relative;
+    margin-top: 20px;
+    
+}
+
+.form-input label{
+    position: absolute;
+    top: -20px;
+    color: white;
+   
+}
+
+.form-input input{
+    border: 1px solid;
+    border-radius: 10px;
+    padding: 10px;
+    width: 250px;
+    border-color: #C2F6FF;
+    outline: none;
+    background-color: rgba(0, 0, 0, .0);
+}
+
+.caixa-login button{
+    margin-top: 20px;
+    width: 100px;
+    height: 30px;
+    border-radius: 15px;
+    border: none;
+    background-color: #C2F6FF;
+    transition: 0.7s;
+    color: gray;
+    font-weight: 600;
+}
+
+.caixa-login button:hover{
+    background-color: #86a3a8;
+}
+
+.caixa-login h1{
+    color: #C2F6FF;
+    font-weight: 300;
+}

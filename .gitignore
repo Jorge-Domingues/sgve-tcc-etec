@@ -1,0 +1,11 @@
+.env
+docker-compose.override.yml
+
+*.log
+logs/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
